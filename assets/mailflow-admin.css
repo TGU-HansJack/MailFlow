@@ -1,0 +1,272 @@
+.mailflow-admin-wrap {
+  --mf-primary: #171717;
+  --mf-primary-soft: #2f2f2f;
+  --mf-border: #e5e5e5;
+  --mf-bg: #f5f5f5;
+  --mf-card: #ffffff;
+  --mf-text: #171717;
+  --mf-muted: #6b7280;
+  --mf-success: #0f7a43;
+  --mf-danger: #b42318;
+  --mf-shadow: 0 1px 2px rgba(0, 0, 0, 0.04), 0 0 0 1px rgba(0, 0, 0, 0.04);
+  padding-bottom: 24px;
+}
+
+.mailflow-admin-head h2 {
+  margin: 0;
+  font-size: 24px;
+  color: var(--mf-text);
+}
+
+.mailflow-admin-head .mailflow-sub {
+  margin-top: 4px;
+  color: var(--mf-muted);
+  font-size: 13px;
+}
+
+.mailflow-alert {
+  margin: 14px 0 0;
+  border-radius: 12px;
+  padding: 10px 12px;
+  border: 1px solid var(--mf-border);
+  background: #f8fafc;
+  font-size: 13px;
+}
+
+.mailflow-alert.is-success {
+  border-color: #a7f3d0;
+  background: #ecfdf3;
+  color: var(--mf-success);
+}
+
+.mailflow-alert.is-error {
+  border-color: #fecaca;
+  background: #fef2f2;
+  color: var(--mf-danger);
+}
+
+.mailflow-cards {
+  margin-top: 16px;
+  display: grid;
+  gap: 12px;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.mailflow-card {
+  border: 1px solid var(--mf-border);
+  border-radius: 12px;
+  background: var(--mf-card);
+  box-shadow: var(--mf-shadow);
+  padding: 12px;
+}
+
+.mailflow-card .k {
+  color: var(--mf-muted);
+  font-size: 12px;
+}
+
+.mailflow-card .v {
+  margin-top: 6px;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.mailflow-panel {
+  margin-top: 14px;
+  border: 1px solid var(--mf-border);
+  border-radius: 12px;
+  background: var(--mf-card);
+  box-shadow: var(--mf-shadow);
+  padding: 14px;
+}
+
+.mailflow-panel h3 {
+  margin: 0 0 10px;
+  font-size: 16px;
+}
+
+.mailflow-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+}
+
+.inline-form {
+  display: inline-flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.mailflow-grid {
+  margin-top: 14px;
+  display: grid;
+  gap: 12px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.stack-form .row {
+  margin-bottom: 8px;
+}
+
+.mailflow-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.mailflow-admin-wrap input[type="text"],
+.mailflow-admin-wrap input[type="email"],
+.mailflow-admin-wrap input[type="number"],
+.mailflow-admin-wrap textarea,
+.mailflow-admin-wrap select {
+  width: 100%;
+  box-sizing: border-box;
+  border: 1px solid var(--mf-border);
+  border-radius: 8px;
+  padding: 0 10px;
+  height: 34px;
+  background: #fff;
+}
+
+.mailflow-admin-wrap textarea {
+  min-height: 108px;
+  height: auto;
+  padding: 8px 10px;
+  line-height: 1.7;
+  resize: vertical;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 34px;
+  border: 1px solid var(--mf-border);
+  border-radius: 8px;
+  background: #fff;
+  padding: 0 12px;
+  color: var(--mf-text);
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: #f3f4f6;
+}
+
+.btn.is-primary {
+  border-color: var(--mf-primary);
+  background: var(--mf-primary);
+  color: #fff;
+}
+
+.btn.is-primary:hover {
+  border-color: var(--mf-primary-soft);
+  background: var(--mf-primary-soft);
+}
+
+.btn.is-danger {
+  border-color: #dc2626;
+  background: #dc2626;
+  color: #fff;
+}
+
+.btn.btn-xs {
+  height: 28px;
+  padding: 0 10px;
+  font-size: 12px;
+}
+
+.mailflow-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.mailflow-table th,
+.mailflow-table td {
+  padding: 10px 8px;
+  border-bottom: 1px solid var(--mf-border);
+  vertical-align: top;
+  text-align: left;
+}
+
+.mailflow-table th {
+  font-size: 12px;
+  color: var(--mf-muted);
+}
+
+.mailflow-table code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+}
+
+.mailflow-table .ops {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.mailflow-table .ops form {
+  display: inline-flex;
+  gap: 6px;
+  align-items: center;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  border-radius: 999px;
+  padding: 2px 8px;
+  font-size: 12px;
+  border: 1px solid var(--mf-border);
+}
+
+.badge.b-subscribed {
+  background: #ecfdf3;
+  border-color: #a7f3d0;
+  color: #116c3d;
+}
+
+.badge.b-pending {
+  background: #fffbeb;
+  border-color: #fcd34d;
+  color: #854d0e;
+}
+
+.badge.b-unsubscribed {
+  background: #eff6ff;
+  border-color: #bfdbfe;
+  color: #1d4ed8;
+}
+
+.badge.b-blacklisted {
+  background: #fef2f2;
+  border-color: #fecaca;
+  color: #b42318;
+}
+
+@media (max-width: 1200px) {
+  .mailflow-cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .mailflow-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 720px) {
+  .mailflow-cards {
+    grid-template-columns: 1fr;
+  }
+  .mailflow-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .inline-form {
+    width: 100%;
+    flex-direction: column;
+    align-items: stretch;
+  }
+}
+

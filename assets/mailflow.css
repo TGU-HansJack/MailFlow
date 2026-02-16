@@ -1,0 +1,241 @@
+:root {
+  --mailflow-primary: #171717;
+  --mailflow-primary-soft: #2f2f2f;
+  --mailflow-bg: #f5f6f8;
+  --mailflow-card: #ffffff;
+  --mailflow-border: #e6e6e6;
+  --mailflow-text: #111111;
+  --mailflow-muted: #666666;
+  --mailflow-radius: 12px;
+  --mailflow-shadow: 0 1px 2px rgba(0, 0, 0, 0.04), 0 0 0 1px rgba(0, 0, 0, 0.04);
+}
+
+.mailflow-root,
+.mailflow-post-cta {
+  width: 100%;
+  max-width: 420px;
+  margin: 16px auto;
+}
+
+.mailflow-card {
+  background: var(--mailflow-card);
+  border: 1px solid var(--mailflow-border);
+  border-radius: var(--mailflow-radius);
+  box-shadow: var(--mailflow-shadow);
+  padding: 14px;
+}
+
+.mailflow-title {
+  margin: 0 0 10px;
+  font-size: 15px;
+  color: var(--mailflow-text);
+  font-weight: 700;
+  letter-spacing: 0.1px;
+}
+
+.mailflow-form {
+  display: grid;
+  gap: 8px;
+  width: 100%;
+}
+
+.mailflow-form .mailflow-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 38px;
+}
+
+.mailflow-form input[type="email"],
+.mailflow-form input[type="text"],
+.mailflow-form textarea,
+.mailflow-form select {
+  box-sizing: border-box;
+  width: 100%;
+  height: 38px;
+  border: 1px solid var(--mailflow-border);
+  border-radius: 10px;
+  padding: 0 10px;
+  outline: none;
+  font-size: 14px;
+  color: var(--mailflow-text);
+  background: #fff;
+  margin: 0;
+  line-height: 1.4;
+}
+
+.mailflow-form input:focus,
+.mailflow-form textarea:focus,
+.mailflow-form select:focus {
+  border-color: #9ca3af;
+  box-shadow: 0 0 0 3px rgba(17, 17, 17, 0.08);
+}
+
+.mailflow-form button {
+  -webkit-appearance: none;
+  appearance: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 38px;
+  padding: 0 12px;
+  border: 1px solid var(--mailflow-primary);
+  border-radius: 10px;
+  background: var(--mailflow-primary);
+  color: #fff;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1;
+  text-align: center;
+  white-space: nowrap;
+  cursor: pointer;
+  margin: 0;
+}
+
+.mailflow-form button:hover {
+  background: var(--mailflow-primary-soft);
+  border-color: var(--mailflow-primary-soft);
+}
+
+.mailflow-msg {
+  border: 1px solid #dfdfdf;
+  border-radius: 10px;
+  padding: 8px 10px;
+  font-size: 13px;
+  color: var(--mailflow-muted);
+  background: #fafafa;
+}
+
+.mailflow-msg.is-ok {
+  border-color: #9ddbb7;
+  background: #f2fbf6;
+  color: #116c3d;
+}
+
+.mailflow-msg.is-error {
+  border-color: #f2b7bf;
+  background: #fff5f6;
+  color: #9b1f2f;
+}
+
+.mailflow-hp {
+  position: absolute !important;
+  left: -9999px !important;
+  width: 1px !important;
+  height: 1px !important;
+  opacity: 0 !important;
+}
+
+.mailflow-post-cta {
+  margin-top: 22px;
+}
+
+.mailflow-form.is-compact .mailflow-title {
+  margin-bottom: 8px;
+}
+
+.mailflow-page {
+  margin: 0;
+  min-height: 100vh;
+  background: radial-gradient(circle at 20% -10%, #ffffff, var(--mailflow-bg));
+  color: var(--mailflow-text);
+  font-family: "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+}
+
+.mailflow-page-main {
+  max-width: 520px;
+  margin: 0 auto;
+  padding: 40px 16px;
+}
+
+.mailflow-page-main h1 {
+  margin: 0 0 10px;
+  font-size: 28px;
+}
+
+.mailflow-page-sub {
+  margin: 0 0 16px;
+  color: var(--mailflow-muted);
+}
+
+.mailflow-popup-mask {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.38);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  z-index: 9998;
+  padding: 14px;
+}
+
+.mailflow-popup-mask.is-open {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+}
+
+.mailflow-popup-panel {
+  width: min(96vw, 430px);
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.mailflow-popup-panel > .mailflow-card {
+  width: 100%;
+  margin: 0;
+}
+
+.mailflow-popup-close {
+  position: absolute;
+  right: 8px;
+  top: 8px;
+  width: 24px;
+  height: 24px;
+  padding: 0;
+  margin: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  color: #111;
+  line-height: 1;
+  opacity: 0.72;
+  cursor: pointer;
+}
+
+.mailflow-popup-close:hover {
+  opacity: 1;
+}
+
+.mailflow-popup-close svg {
+  display: block;
+  width: 24px;
+  height: 24px;
+}
+
+.mailflow-comment-optin {
+  margin-top: 10px;
+  font-size: 13px;
+  color: #555;
+}
+
+@media (max-width: 640px) {
+  .mailflow-root,
+  .mailflow-post-cta {
+    max-width: 100%;
+    margin: 12px 0;
+  }
+
+  .mailflow-card {
+    border-radius: 10px;
+    padding: 12px;
+  }
+}
